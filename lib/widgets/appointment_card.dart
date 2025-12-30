@@ -131,7 +131,7 @@ class AppointmentCard extends StatelessWidget {
                         color: Colors.white.withOpacity(0.8),
                       ),
                     ),
-                    if (isUpcoming && daysDifference >= 0) ..[
+                    if (isUpcoming && daysDifference >= 0) ...<Widget>[
                       SizedBox(height: 2),
                       Text(
                         daysDifference == 0

@@ -159,7 +159,7 @@ class _TaskItemState extends State<TaskItem>
                                     color: AppConstants.subtitleColor,
                                   ),
                                 ),
-                                if (widget.pet != null) ..[
+                                if (widget.pet != null) ...<Widget>[
                                   SizedBox(width: 8),
                                   Text(
                                     '•',
@@ -194,7 +194,7 @@ class _TaskItemState extends State<TaskItem>
                                   : AppConstants.textColor,
                             ),
                           ),
-                          if (widget.task.repeatFrequency != 'Never') ..[
+                          if (widget.task.repeatFrequency != 'Never') ...<Widget>[
                             SizedBox(height: 2),
                             Container(
                               padding: EdgeInsets.symmetric(

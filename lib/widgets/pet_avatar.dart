@@ -62,7 +62,7 @@ class PetAvatar extends StatelessWidget {
                     : _buildFallbackAvatar(),
               ),
             ),
-            if (showName) ..[
+            if (showName) ...<Widget>[
               SizedBox(height: 8),
               Container(
                 width: size + 16,
